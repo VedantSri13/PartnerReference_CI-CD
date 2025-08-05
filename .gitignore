@@ -1,6 +1,7 @@
-# CAP Poetry Slam Manager implementation
+# CAP partner-reference-application
 _out
 *.db
+*.sqlite
 connection.properties
 default-*.json
 .cdsrc-private.json
@@ -9,20 +10,15 @@ node_modules/
 target/
 dist/
 resources/
-app/
-srv/
-approuter/
-mtx/
-*.*-mt_mta_build_tmp
+.vscode/
 coverage/
-srv/external/*
+srv/external/
+cli/
+.env
 
 # Web IDE, App Studio
 .che/
 .gen/
-cli/
-.vscode
-.idea
 
 # MTA
 *_mta_build_tmp
@@ -38,7 +34,3 @@ Makefile*.mta
 
 *.iml
 *.flattened-pom.xml
-
-default-*.json
-package-lock.json
-.env
